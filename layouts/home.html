@@ -1,0 +1,10 @@
+{{- /*
+  Site home = the portfolio page. Renders the same body as /portfolio, fed
+  from content/portfolio/_index.md. The blog index lives at /posts/ (Blog in
+  the menu). Delete this file to get PaperMod's post-list home back.
+*/ -}}
+{{- define "main" }}
+{{- with site.GetPage "/portfolio" }}
+{{ partial "pf_main.html" . }}
+{{- end }}
+{{- end }}{{/* end main */}}

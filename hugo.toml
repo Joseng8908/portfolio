@@ -119,12 +119,10 @@ pygmentsUseClasses = true
   disableAnchoredHeadings = false
 
   # ─── Home banner ───────────────────────────────────────────────────────────
-  # homeInfoParams = short banner + recent post list underneath.
-  # (profileMode is the alternative: centered avatar, no post list. Not used.)
+  # The site home is the portfolio page (layouts/home.html), so PaperMod's
+  # home banner is not rendered. Kept so removing layouts/home.html restores
+  # the stock banner + post list.
   [params.homeInfoParams]
-    # The home banner renders the /portfolio identity header instead of this
-    # text (see layouts/_partials/home_info.html). The table must stay
-    # non-empty: PaperMod only shows the banner when it is set.
     Title = "Systems Archive"
 
   [[params.socialIcons]]
